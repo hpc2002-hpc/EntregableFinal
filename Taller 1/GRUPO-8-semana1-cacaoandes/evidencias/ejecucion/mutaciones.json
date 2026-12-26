@@ -1,0 +1,84 @@
+[
+  {
+    "funcion": "validarEvento",
+    "defecto": "Fecha comprobada solo con Date.parse",
+    "debeDetectar": "E04",
+    "detectado": [
+      "E04"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "validarEvento",
+    "defecto": "Se ignoran campos adicionales",
+    "debeDetectar": "E05",
+    "detectado": [
+      "E05"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "verificarAutoria",
+    "defecto": "Se acepta la clave de cualquier actor registrado",
+    "debeDetectar": "F03",
+    "detectado": [
+      "F03"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "verificarAutoria",
+    "defecto": "Se ignora la red recibida",
+    "debeDetectar": "F04",
+    "detectado": [
+      "F04"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "verificarInclusion",
+    "defecto": "Se acepta cualquier prueba presente",
+    "debeDetectar": "M02",
+    "detectado": [
+      "M02",
+      "M03"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "evaluarQuorum",
+    "defecto": "Se ignoran los votos erróneos",
+    "debeDetectar": "Q06",
+    "detectado": [
+      "Q06"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "evaluarQuorum",
+    "defecto": "No se exigen tres organizaciones",
+    "debeDetectar": "Q05",
+    "detectado": [
+      "Q05"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "validarCadena",
+    "defecto": "No se entrega el checkpoint",
+    "debeDetectar": "C04",
+    "detectado": [
+      "C04"
+    ],
+    "estado": "OK"
+  },
+  {
+    "funcion": "recuperarCapacidad",
+    "defecto": "No se compara la huella autorizada",
+    "debeDetectar": "R03",
+    "detectado": [
+      "R03"
+    ],
+    "estado": "OK"
+  }
+]

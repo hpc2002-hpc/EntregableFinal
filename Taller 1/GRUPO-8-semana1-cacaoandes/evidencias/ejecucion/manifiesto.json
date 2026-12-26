@@ -1,0 +1,117 @@
+{
+  "inicio": "2026-12-05T16:19:53.870Z",
+  "fin": "2026-12-05T16:19:58.571Z",
+  "commitCodigo": "550d9f7",
+  "cambiosSinConfirmar": false,
+  "node": "24.23.0",
+  "plataforma": "linux",
+  "pasos": [
+    {
+      "paso": "01_diagnostico",
+      "comando": "node scripts/diagnostico.mjs",
+      "codigo": 0
+    },
+    {
+      "paso": "02_pruebas_base",
+      "comando": "node --test test/base.test.mjs",
+      "codigo": 0
+    },
+    {
+      "paso": "03_grupo_E",
+      "comando": "node scripts/ejecutar.mjs --grupo=E",
+      "codigo": 0
+    },
+    {
+      "paso": "03_grupo_F",
+      "comando": "node scripts/ejecutar.mjs --grupo=F",
+      "codigo": 0
+    },
+    {
+      "paso": "03_grupo_M",
+      "comando": "node scripts/ejecutar.mjs --grupo=M",
+      "codigo": 0
+    },
+    {
+      "paso": "03_grupo_Q",
+      "comando": "node scripts/ejecutar.mjs --grupo=Q",
+      "codigo": 0
+    },
+    {
+      "paso": "03_grupo_C",
+      "comando": "node scripts/ejecutar.mjs --grupo=C",
+      "codigo": 0
+    },
+    {
+      "paso": "03_grupo_R",
+      "comando": "node scripts/ejecutar.mjs --grupo=R",
+      "codigo": 0
+    },
+    {
+      "paso": "04_ejecucion_completa",
+      "comando": "node scripts/ejecutar.mjs",
+      "codigo": 0
+    },
+    {
+      "paso": "05_pruebas_automaticas",
+      "comando": "node --test test/actividad.test.mjs test/base.test.mjs",
+      "codigo": 0
+    },
+    {
+      "paso": "06_trazabilidad_CAC-201",
+      "comando": "node scripts/trazabilidad.mjs CAC-201",
+      "codigo": 0
+    },
+    {
+      "paso": "07_trazabilidad_CAC-202",
+      "comando": "node scripts/trazabilidad.mjs CAC-202",
+      "codigo": 0
+    },
+    {
+      "paso": "08_escenarios",
+      "comando": "node scripts/escenarios.mjs",
+      "codigo": 0
+    },
+    {
+      "paso": "09_mutaciones",
+      "comando": "node scripts/control_mutaciones.mjs",
+      "codigo": 0
+    },
+    {
+      "paso": "10_limitaciones",
+      "comando": "node scripts/sondeo_limitaciones.mjs",
+      "codigo": 0
+    }
+  ],
+  "sha256": {
+    "resultados.json": "545e56468f9dab4ee97bc2cb80c9291717a650208a8e4b1e75de0d2475ec2974",
+    "cadena.json": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+    "inclusion.json": "f9ff178e65e62e18c14a0633eae744eda5642034c4e08e868bb7a0eb416c4bfa",
+    "referencias/registro_publico.json": "b0cbd1956974527019136e49a8d5b16affb0edcc3f917235d128de14e63b42ca",
+    "referencias/checkpoint.json": "45bee5f1cad33f0725debffbce34bb0dce64a7b2c687e9fde351181330ae3e5b",
+    "nodos/productor.json": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+    "nodos/cooperativa.json": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+    "nodos/transportista.json": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+    "nodos/exportador.json": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+    "escenarios.json": "9340309ffdcd4314a3dae2010eeafe6fa8a5f4b7efa0ff4843936c9f2067c290",
+    "negativos/cadena_modificada.json": "76e99f75f802d4f86e9733b49d135cc83d5cd63728155263938132a43e9a00ff",
+    "negativos/cadena_recalculada.json": "70c195dac21cdda0ac15adce9190b5ac24c314c740d67a7134c3062b405b2568",
+    "negativos/cadena_truncada.json": "96c277b434143b6bb57bca60d6b3baf618b3e48c42ffc11b68499ec3c8344335",
+    "mutaciones.json": "442446d0ee7ed4a4eae0e53607bd539502fbadf2b007ebedcc912ffa57f71b74",
+    "limitaciones.json": "673e3cbcdf4ca80fc727a2d220febfabf03afec142a38867fdfe5e6552910805",
+    "consola/01_diagnostico.txt": "680e981a9ccf847c55445ec06ba9234cdd41686b4fcd5747d28774cfb861eabd",
+    "consola/02_pruebas_base.txt": "bb54ccb5b7b45c3db08fc40c87e648b29e154dffd429a15277b0495d770318eb",
+    "consola/03_grupo_E.txt": "13d77fe05ce911287200d17f2ea6fc0b46f786d8b2f2bb39b56bd3e6ae663613",
+    "consola/03_grupo_F.txt": "238fe4c6e5cefdffcd1a6f57489ed25255bef364b5c2e1390e17a1d4b605d95e",
+    "consola/03_grupo_M.txt": "e0a3933ecc287d44a50f9928fa016b21580881647157019beb49b337ed470b1a",
+    "consola/03_grupo_Q.txt": "6ef9e41711f0f3e4eb2e88e456efa4883cddcaa95383412a3bec3680badf204b",
+    "consola/03_grupo_C.txt": "de7725e648296b25d7c542f8bc3cc589e57812a89c77238412fc113a96264902",
+    "consola/03_grupo_R.txt": "bdf9fa8f0991ff0f8cffc24fefb083a88a16dcb9fe9266fe4ca4642b16e93caf",
+    "consola/04_ejecucion_completa.txt": "70ac156497ab345ca8e6d950a5fd203f588b1c93ce58e302c5c935743fd180b1",
+    "consola/05_pruebas_automaticas.txt": "91e37546782448fa5c96cacf9ce3ab292a379a1096e1fd80e083fc8d55722c50",
+    "consola/06_trazabilidad_CAC-201.txt": "93b791c83eeaa6590451893b9c013836c99bec3ed0f99f825ea6123f4d882519",
+    "consola/07_trazabilidad_CAC-202.txt": "8454eec40d256f5c4377f71dc0d178c4930c601ca8929532dc80380903cd1df7",
+    "consola/08_escenarios.txt": "0f39bea12912f9986865e0f64ae5c9306843c4b89ece807439f1b5037938b940",
+    "consola/09_mutaciones.txt": "e339626b37fe24ee7ddd15cb1fbf6498540baf75e9fb4be4efc5c7378e6f48dd",
+    "consola/10_limitaciones.txt": "2b12cef5d994983dc1e176654d1bfb68cd927aff7af405c92f731b7778aaff72"
+  }
+}

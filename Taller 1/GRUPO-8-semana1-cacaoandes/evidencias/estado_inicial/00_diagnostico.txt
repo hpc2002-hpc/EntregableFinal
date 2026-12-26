@@ -1,0 +1,4 @@
+Entorno correcto: Node.js 24.23.0
+Caso: CacaoAndes; 6 eventos; 4 organizaciones.
+SHA-256 disponible: true
+Las seis funciones de src/actividad.mjs constituyen el trabajo práctico.

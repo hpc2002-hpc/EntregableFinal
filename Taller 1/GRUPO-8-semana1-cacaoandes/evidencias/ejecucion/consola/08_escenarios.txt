@@ -1,0 +1,29 @@
+$ node scripts/escenarios.mjs
+[OK] S-F1 (positivo) Mensaje original con su firma: ACEPTA
+[OK] S-F2 (negativo) Misma firma, cantidad 150 cambiada a 151: RECHAZA
+[OK] S-M1 (positivo) Primera transacción con la prueba recibida: ACEPTA
+[OK] S-M2 (negativo) Transacción modificada: RECHAZA
+[OK] S-M3 (negativo) Hermano de la prueba alterado: RECHAZA
+[OK] S-M4 (negativo) Raíz de referencia de otro bloque: RECHAZA
+[OK] S-Q1 (positivo) Cuatro validadores disponibles: ACEPTA [votos válidos 4, organizaciones 4]
+[OK] S-Q2 (positivo) Tres validadores disponibles: ACEPTA [votos válidos 3, organizaciones 3]
+[OK] S-Q3 (negativo) Dos validadores disponibles: RECHAZA [votos válidos 2, organizaciones 2]
+[OK] S-Q4 (negativo) Un voto repetido: RECHAZA -> Validador duplicado. [votos válidos 2, organizaciones 2]
+[OK] S-Q5 (negativo) Tres votos correctos más uno repetido: RECHAZA -> Validador duplicado. [votos válidos 3, organizaciones 3]
+[OK] S-Q6 (negativo) Tres claves atribuidas a una sola organización: RECHAZA [votos válidos 3, organizaciones 1]
+[OK] S-Q7 (negativo) Voto válido emitido para otro bloque (bloque 1) junto a tres correctos: RECHAZA -> Voto con contenido o firma inválidos. [votos válidos 3, organizaciones 3]
+[OK] S-Q8 (negativo) Validador desconocido junto a tres correctos: RECHAZA -> Validador desconocido. [votos válidos 3, organizaciones 3]
+[OK] S-C1 (positivo) Historial completo con checkpoint: ACEPTA
+[OK] S-C2 (negativo) Cantidad modificada sin recalcular hashes: RECHAZA -> Hash o raíz inválidos en bloque 0. Autoría inválida en bloque 0.
+[OK] S-C3 (negativo) Cantidad modificada y hashes recalculados: RECHAZA -> Autoría inválida en bloque 0. Quórum inválido en bloque 0. Quórum inválido en bloque 1. Quórum inválido en bloque 2.
+[OK] S-C4 (negativo) Sin el último bloque, contrastada con el checkpoint: RECHAZA -> La cadena difiere de la referencia confiable.
+[OK] S-C5 (positivo) Sin el último bloque y SIN checkpoint (limitación): ACEPTA
+[OK] S-C6 (positivo) Sin el último bloque con checkpoint SUSTITUIDO (limitación): ACEPTA
+[OK] S-N-productor (positivo) Copia de productor idéntica y válida: ACEPTA
+[OK] S-N-cooperativa (positivo) Copia de cooperativa idéntica y válida: ACEPTA
+[OK] S-N-transportista (positivo) Copia de transportista idéntica y válida: ACEPTA
+[OK] S-N-exportador (positivo) Copia de exportador idéntica y válida: ACEPTA
+[OK] S-N-divergente (negativo) Una copia divergente (truncada) contrastada con el checkpoint: RECHAZA
+
+Escenarios con el resultado esperado: 25/25
+[código de salida: 0]

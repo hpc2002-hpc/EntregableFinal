@@ -1,0 +1,8 @@
+$ node scripts/ejecutar.mjs --grupo=M
+[OK] M01 inclusión contra raíz de referencia
+[OK] M02 transacción modificada
+[OK] M03 hermano alterado en la prueba
+
+Comprobaciones correctas: 3/3
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+[código de salida: 0]

@@ -1,0 +1,424 @@
+✖ E01 evento completo y permitido (1.181287ms)
+✖ E02 cantidad negativa (0.206982ms)
+✖ E03 emisor no admitido (0.087158ms)
+✖ E04 fecha imposible (0.078642ms)
+✖ E05 campo inesperado (0.073779ms)
+✖ F01 firma del emisor autorizado (0.150629ms)
+✖ F02 contenido modificado conserva firma antigua (0.130882ms)
+✖ F03 firma válida de una identidad diferente (0.285081ms)
+✖ F04 firma reutilizada en otra red (0.261658ms)
+✖ Q01 cuatro validadores independientes (0.289584ms)
+✖ Q02 un validador ausente quedan tres (0.120822ms)
+✖ Q03 dos validadores ausentes (0.06269ms)
+✖ Q04 un voto repetido no aumenta el poder (0.042773ms)
+✖ Q05 tres firmas bajo una sola organización (0.104663ms)
+✖ Q06 voto de identidad desconocida (0.053427ms)
+✖ Q07 firmas válidas para otro bloque (0.313521ms)
+✖ M01 inclusión contra raíz de referencia (0.10585ms)
+✖ M02 transacción modificada (0.08901ms)
+✖ M03 hermano alterado en la prueba (0.060356ms)
+✖ C01 historial íntegro y certificado (0.043577ms)
+✖ C02 alteración de un registro (0.077968ms)
+✖ C03 recálculo de hashes no renueva firmas (0.285051ms)
+✖ C04 truncamiento frente a checkpoint confiable (0.08693ms)
+✖ C05 un prefijo válido requiere referencia para detectar truncamiento (0.161433ms)
+✖ C06 evento repetido aunque se vuelva a firmar el bloque (1.060448ms)
+✖ R01 respaldo y contraseña correctos (0.099248ms)
+✖ R02 contraseña incorrecta (0.0358ms)
+✖ R03 identidad recuperada diferente a la autorizada (0.028748ms)
+✖ R04 respaldo cifrado manipulado (0.081537ms)
+✔ B01 vector conocido SHA-256 (1.454493ms)
+✔ B02 el orden de campos no altera la representación canónica (0.191206ms)
+✔ B03 se rechazan valores no admitidos (0.157171ms)
+✔ B04 Merkle admite una sola hoja (0.455492ms)
+✔ B05 Merkle comprueba cada hoja de un árbol impar (0.440278ms)
+✔ B06 una prueba no acepta una posición fuera del árbol (0.211449ms)
+✔ B07 firmas separadas por dominio (2.591229ms)
+✔ B08 respaldo recupera la misma huella pública (75.961379ms)
+✔ B09 una contraseña incorrecta no recupera la clave (83.625939ms)
+✔ B10 el formato del respaldo limita los parámetros de derivación (42.553085ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 10
+ℹ fail 29
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 407.113126
+
+✖ failing tests:
+
+test at test/actividad.test.mjs:8:3
+✖ E01 evento completo y permitido (1.181287ms)
+  Error: PENDIENTE: implementar validarEvento
+      at Module.validarEvento (./src/actividad.mjs:13:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:12:57)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+test at test/actividad.test.mjs:8:3
+✖ E02 cantidad negativa (0.206982ms)
+  Error: PENDIENTE: implementar validarEvento
+      at Module.validarEvento (./src/actividad.mjs:13:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:13:48)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+
+test at test/actividad.test.mjs:8:3
+✖ E03 emisor no admitido (0.087158ms)
+  Error: PENDIENTE: implementar validarEvento
+      at Module.validarEvento (./src/actividad.mjs:13:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:14:49)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ E04 fecha imposible (0.078642ms)
+  Error: PENDIENTE: implementar validarEvento
+      at Module.validarEvento (./src/actividad.mjs:13:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:15:46)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ E05 campo inesperado (0.073779ms)
+  Error: PENDIENTE: implementar validarEvento
+      at Module.validarEvento (./src/actividad.mjs:13:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:16:47)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ F01 firma del emisor autorizado (0.150629ms)
+  Error: PENDIENTE: implementar verificarAutoria
+      at Module.verificarAutoria (./src/actividad.mjs:18:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:17:57)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ F02 contenido modificado conserva firma antigua (0.130882ms)
+  Error: PENDIENTE: implementar verificarAutoria
+      at Module.verificarAutoria (./src/actividad.mjs:18:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:19:65)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ F03 firma válida de una identidad diferente (0.285081ms)
+  Error: PENDIENTE: implementar verificarAutoria
+      at Module.verificarAutoria (./src/actividad.mjs:18:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:24:14)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ F04 firma reutilizada en otra red (0.261658ms)
+  Error: PENDIENTE: implementar verificarAutoria
+      at Module.verificarAutoria (./src/actividad.mjs:18:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:26:60)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q01 cuatro validadores independientes (0.289584ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:27:63)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q02 un validador ausente quedan tres (0.120822ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:28:62)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q03 dos validadores ausentes (0.06269ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:29:55)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q04 un voto repetido no aumenta el poder (0.042773ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:30:67)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q05 tres firmas bajo una sola organización (0.104663ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:34:14)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q06 voto de identidad desconocida (0.053427ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:36:60)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ Q07 firmas válidas para otro bloque (0.313521ms)
+  Error: PENDIENTE: implementar evaluarQuorum
+      at Module.evaluarQuorum (./src/actividad.mjs:23:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:39:62)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ M01 inclusión contra raíz de referencia (0.10585ms)
+  Error: PENDIENTE: implementar verificarInclusion
+      at Module.verificarInclusion (./src/actividad.mjs:28:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:41:65)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ M02 transacción modificada (0.08901ms)
+  Error: PENDIENTE: implementar verificarInclusion
+      at Module.verificarInclusion (./src/actividad.mjs:28:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:43:69)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ M03 hermano alterado en la prueba (0.060356ms)
+  Error: PENDIENTE: implementar verificarInclusion
+      at Module.verificarInclusion (./src/actividad.mjs:28:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:46:76)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ C01 historial íntegro y certificado (0.043577ms)
+  Error: PENDIENTE: implementar validarCadena
+      at Module.validarCadena (./src/actividad.mjs:33:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:48:61)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ C02 alteración de un registro (0.077968ms)
+  Error: PENDIENTE: implementar validarCadena
+      at Module.validarCadena (./src/actividad.mjs:33:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:50:98)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ C03 recálculo de hashes no renueva firmas (0.285051ms)
+  Error: PENDIENTE: implementar validarCadena
+      at Module.validarCadena (./src/actividad.mjs:33:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:60:14)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ C04 truncamiento frente a checkpoint confiable (0.08693ms)
+  Error: PENDIENTE: implementar validarCadena
+      at Module.validarCadena (./src/actividad.mjs:33:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:62:73)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ C05 un prefijo válido requiere referencia para detectar truncamiento (0.161433ms)
+  Error: PENDIENTE: implementar validarCadena
+      at Module.validarCadena (./src/actividad.mjs:33:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:63:94)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ C06 evento repetido aunque se vuelva a firmar el bloque (1.060448ms)
+  Error: PENDIENTE: implementar validarCadena
+      at Module.validarCadena (./src/actividad.mjs:33:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:73:14)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ R01 respaldo y contraseña correctos (0.099248ms)
+  Error: PENDIENTE: implementar recuperarCapacidad
+      at Module.recuperarCapacidad (./src/actividad.mjs:38:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:75:61)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ R02 contraseña incorrecta (0.0358ms)
+  Error: PENDIENTE: implementar recuperarCapacidad
+      at Module.recuperarCapacidad (./src/actividad.mjs:38:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:76:52)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ R03 identidad recuperada diferente a la autorizada (0.028748ms)
+  Error: PENDIENTE: implementar recuperarCapacidad
+      at Module.recuperarCapacidad (./src/actividad.mjs:38:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:77:77)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at test/actividad.test.mjs:8:3
+✖ R04 respaldo cifrado manipulado (0.081537ms)
+  Error: PENDIENTE: implementar recuperarCapacidad
+      at Module.recuperarCapacidad (./src/actividad.mjs:38:9)
+      at Object.ejecutar (./src/casos_prueba.mjs:79:78)
+      at TestContext.<anonymous> (./test/actividad.test.mjs:8:45)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)

@@ -1,0 +1,32 @@
+[PENDIENTE] E01 evento completo y permitido
+[PENDIENTE] E02 cantidad negativa
+[PENDIENTE] E03 emisor no admitido
+[PENDIENTE] E04 fecha imposible
+[PENDIENTE] E05 campo inesperado
+[PENDIENTE] F01 firma del emisor autorizado
+[PENDIENTE] F02 contenido modificado conserva firma antigua
+[PENDIENTE] F03 firma válida de una identidad diferente
+[PENDIENTE] F04 firma reutilizada en otra red
+[PENDIENTE] Q01 cuatro validadores independientes
+[PENDIENTE] Q02 un validador ausente quedan tres
+[PENDIENTE] Q03 dos validadores ausentes
+[PENDIENTE] Q04 un voto repetido no aumenta el poder
+[PENDIENTE] Q05 tres firmas bajo una sola organización
+[PENDIENTE] Q06 voto de identidad desconocida
+[PENDIENTE] Q07 firmas válidas para otro bloque
+[PENDIENTE] M01 inclusión contra raíz de referencia
+[PENDIENTE] M02 transacción modificada
+[PENDIENTE] M03 hermano alterado en la prueba
+[PENDIENTE] C01 historial íntegro y certificado
+[PENDIENTE] C02 alteración de un registro
+[PENDIENTE] C03 recálculo de hashes no renueva firmas
+[PENDIENTE] C04 truncamiento frente a checkpoint confiable
+[PENDIENTE] C05 un prefijo válido requiere referencia para detectar truncamiento
+[PENDIENTE] C06 evento repetido aunque se vuelva a firmar el bloque
+[PENDIENTE] R01 respaldo y contraseña correctos
+[PENDIENTE] R02 contraseña incorrecta
+[PENDIENTE] R03 identidad recuperada diferente a la autorizada
+[PENDIENTE] R04 respaldo cifrado manipulado
+
+Comprobaciones correctas: 0/29
+Revise salidas/resultados.json. En el repositorio inicial se esperan tareas pendientes.

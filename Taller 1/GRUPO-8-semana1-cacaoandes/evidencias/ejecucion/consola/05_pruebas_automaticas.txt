@@ -1,0 +1,49 @@
+$ node --test test/actividad.test.mjs test/base.test.mjs
+✔ E01 evento completo y permitido (1.842365ms)
+✔ E02 cantidad negativa (0.213526ms)
+✔ E03 emisor no admitido (0.095609ms)
+✔ E04 fecha imposible (0.17063ms)
+✔ E05 campo inesperado (0.165574ms)
+✔ F01 firma del emisor autorizado (0.816041ms)
+✔ F02 contenido modificado conserva firma antigua (0.660022ms)
+✔ F03 firma válida de una identidad diferente (0.692377ms)
+✔ F04 firma reutilizada en otra red (0.526449ms)
+✔ Q01 cuatro validadores independientes (1.291524ms)
+✔ Q02 un validador ausente quedan tres (0.91534ms)
+✔ Q03 dos validadores ausentes (0.570538ms)
+✔ Q04 un voto repetido no aumenta el poder (0.601231ms)
+✔ Q05 tres firmas bajo una sola organización (0.77318ms)
+✔ Q06 voto de identidad desconocida (0.682294ms)
+✔ Q07 firmas válidas para otro bloque (0.508538ms)
+✔ M01 inclusión contra raíz de referencia (0.396149ms)
+✔ M02 transacción modificada (0.217427ms)
+✔ M03 hermano alterado en la prueba (0.14112ms)
+✔ C01 historial íntegro y certificado (3.807682ms)
+✔ C02 alteración de un registro (3.728604ms)
+✔ C03 recálculo de hashes no renueva firmas (1.883356ms)
+✔ C04 truncamiento frente a checkpoint confiable (2.276588ms)
+✔ C05 un prefijo válido requiere referencia para detectar truncamiento (2.326701ms)
+✔ C06 evento repetido aunque se vuelva a firmar el bloque (4.603497ms)
+✔ R01 respaldo y contraseña correctos (55.986562ms)
+✔ R02 contraseña incorrecta (39.171967ms)
+✔ R03 identidad recuperada diferente a la autorizada (39.366924ms)
+✔ R04 respaldo cifrado manipulado (39.768136ms)
+✔ B01 vector conocido SHA-256 (2.725562ms)
+✔ B02 el orden de campos no altera la representación canónica (0.625067ms)
+✔ B03 se rechazan valores no admitidos (0.597517ms)
+✔ B04 Merkle admite una sola hoja (0.98981ms)
+✔ B05 Merkle comprueba cada hoja de un árbol impar (1.055999ms)
+✔ B06 una prueba no acepta una posición fuera del árbol (0.576011ms)
+✔ B07 firmas separadas por dominio (5.502203ms)
+✔ B08 respaldo recupera la misma huella pública (105.534174ms)
+✔ B09 una contraseña incorrecta no recupera la clave (93.635411ms)
+✔ B10 el formato del respaldo limita los parámetros de derivación (48.174691ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 727.003892
+[código de salida: 0]

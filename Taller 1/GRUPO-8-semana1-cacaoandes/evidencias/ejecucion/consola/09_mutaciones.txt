@@ -1,0 +1,11 @@
+$ node scripts/control_mutaciones.mjs
+[OK] validarEvento: Fecha comprobada solo con Date.parse -> detectado por E04
+[OK] validarEvento: Se ignoran campos adicionales -> detectado por E05
+[OK] verificarAutoria: Se acepta la clave de cualquier actor registrado -> detectado por F03
+[OK] verificarAutoria: Se ignora la red recibida -> detectado por F04
+[OK] verificarInclusion: Se acepta cualquier prueba presente -> detectado por M02, M03
+[OK] evaluarQuorum: Se ignoran los votos erróneos -> detectado por Q06
+[OK] evaluarQuorum: No se exigen tres organizaciones -> detectado por Q05
+[OK] validarCadena: No se entrega el checkpoint -> detectado por C04
+[OK] recuperarCapacidad: No se compara la huella autorizada -> detectado por R03
+[código de salida: 0]

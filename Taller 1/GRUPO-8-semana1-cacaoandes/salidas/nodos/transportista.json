@@ -1,0 +1,170 @@
+[
+  {
+    "cabecera": {
+      "version": 1,
+      "red": "cacaoandes-aula-s1",
+      "indice": 0,
+      "anterior": "0000000000000000000000000000000000000000000000000000000000000000",
+      "raizMerkle": "c0adae8dcb50e471cba8c3df76f69e2801ccde79dd86a9b397b374541e7f7d8c"
+    },
+    "hash": "d300a317da1ac16523568c4cf8beb27c29cca06eb4bd18440c1dfbc8f3be464e",
+    "transacciones": [
+      {
+        "evento": {
+          "id": "CA-001",
+          "lote": "CAC-201",
+          "tipo": "REGISTRO",
+          "emisor": "productor",
+          "cantidad": 150,
+          "fecha": "2026-10-12T09:00:00.000Z"
+        },
+        "firma": "O01+bP2yEQS3VN9Xdfj5MLDa9KUOuwg6mJoyfJGZUZBAPlDSoLP19RYF6bfAfNN3et2aFihEEHwFqhsqaf0PDA=="
+      },
+      {
+        "evento": {
+          "id": "CA-002",
+          "lote": "CAC-201",
+          "tipo": "DESPACHO",
+          "emisor": "transportista",
+          "cantidad": 150,
+          "fecha": "2026-10-12T10:00:00.000Z"
+        },
+        "firma": "wlwkGp5XLEVC2nAqaXbAun4PpouACOnUbXgBGZHEbgZOT3VeYNR6UePHismHHpicPl8cTeBiFXP2OM4PEIMOBw=="
+      }
+    ],
+    "votos": [
+      {
+        "validador": "v_productor",
+        "hashBloque": "d300a317da1ac16523568c4cf8beb27c29cca06eb4bd18440c1dfbc8f3be464e",
+        "firma": "88zOyx5xPMBO26TlcL7gwrjKaMtT0EaeaNHMol8u6rrXpzBfkGGn9F/maMZEcJxSOxQjPU6NX4ks5NV16kx4Dg=="
+      },
+      {
+        "validador": "v_cooperativa",
+        "hashBloque": "d300a317da1ac16523568c4cf8beb27c29cca06eb4bd18440c1dfbc8f3be464e",
+        "firma": "tKj1sZfSqQuTG7qj/SXO5tH+m23lE/6I7pCf0eKB0IftY7PJTyNqhsa2hXMEMmNBVj3EEb1n55W7+tVL5YGFAQ=="
+      },
+      {
+        "validador": "v_transportista",
+        "hashBloque": "d300a317da1ac16523568c4cf8beb27c29cca06eb4bd18440c1dfbc8f3be464e",
+        "firma": "jOrQ7SpOnBt5H2QMs4MMXkbuEEru2p331JwpZtY2LjCndjDQ1JzpVcBL2petmqHEc3+2bdLgyMvaaKK0aLxEBw=="
+      },
+      {
+        "validador": "v_exportador",
+        "hashBloque": "d300a317da1ac16523568c4cf8beb27c29cca06eb4bd18440c1dfbc8f3be464e",
+        "firma": "i0ln2fy0L7gRxacFYu1dFxzEtHPh0GfmUS1qZ4V5zjFI029648DuEidugh22N+h9Oa3QvWDiwtkbwUFrhlTIDA=="
+      }
+    ]
+  },
+  {
+    "cabecera": {
+      "version": 1,
+      "red": "cacaoandes-aula-s1",
+      "indice": 1,
+      "anterior": "d300a317da1ac16523568c4cf8beb27c29cca06eb4bd18440c1dfbc8f3be464e",
+      "raizMerkle": "4212bfd3f39ab9f721b9b6d7f0a751f0d3f54ae09fe631479edb7d9efff0584d"
+    },
+    "hash": "08e785f51bebfb3309272afaeba791a82ffc450159bde7a6f93e3bb11e631edc",
+    "transacciones": [
+      {
+        "evento": {
+          "id": "CA-003",
+          "lote": "CAC-201",
+          "tipo": "RECEPCION",
+          "emisor": "exportador",
+          "cantidad": 150,
+          "fecha": "2026-10-12T11:00:00.000Z"
+        },
+        "firma": "QfBXJ4/tWJwcCkeqaMbu1eO6pr9TwSjk9xGWBSqXuYRyXwnFXP9X3UJLTuUgQZhw8EPZP5ZIsncaDYT2n2F4Bg=="
+      },
+      {
+        "evento": {
+          "id": "CA-004",
+          "lote": "CAC-202",
+          "tipo": "REGISTRO",
+          "emisor": "productor",
+          "cantidad": 90,
+          "fecha": "2026-10-13T09:00:00.000Z"
+        },
+        "firma": "78l3ZJbzLqUHEVmuqbVF4SmRY/RN6WInVuJEdDGrULCPHU2x/nmtkjuCiXiuYjWA3DhMDG6V9cP9VV6z1fdxCQ=="
+      }
+    ],
+    "votos": [
+      {
+        "validador": "v_productor",
+        "hashBloque": "08e785f51bebfb3309272afaeba791a82ffc450159bde7a6f93e3bb11e631edc",
+        "firma": "G4sYV7dcqoj+7NPVcfGUIw5Crkcei+6F0gmCUoxYXG5sne8wkODb40L42yPaw1Fsd7/LbFcNisT85QrzfLbgDg=="
+      },
+      {
+        "validador": "v_cooperativa",
+        "hashBloque": "08e785f51bebfb3309272afaeba791a82ffc450159bde7a6f93e3bb11e631edc",
+        "firma": "MSjYmCVF+NVaMbuye5hMrhjI7pww07Z2Rt4SQ2XwBtB33eRizvy+zVLmMRh7vyPzPDWljQLzg7RP+bTqEbZEDg=="
+      },
+      {
+        "validador": "v_transportista",
+        "hashBloque": "08e785f51bebfb3309272afaeba791a82ffc450159bde7a6f93e3bb11e631edc",
+        "firma": "P2BC1+urCdebfR/94EOciLxRZAl7euukTO4q6vCkdHRjRVHaRfoz9hZP+Ls/sip0eT7N2u7Pxm0Uz1oEZiN3DQ=="
+      },
+      {
+        "validador": "v_exportador",
+        "hashBloque": "08e785f51bebfb3309272afaeba791a82ffc450159bde7a6f93e3bb11e631edc",
+        "firma": "2OsjI7p/LXgxK445ihhT6IRZ5oZXK65CZF0+uQNa8DHwrE0XbMguWnVeLTAS7KzP0k4/bQAmf//oLGt/j657Ag=="
+      }
+    ]
+  },
+  {
+    "cabecera": {
+      "version": 1,
+      "red": "cacaoandes-aula-s1",
+      "indice": 2,
+      "anterior": "08e785f51bebfb3309272afaeba791a82ffc450159bde7a6f93e3bb11e631edc",
+      "raizMerkle": "c9f1e2e0795c000634918b745241580da7b273e64394f4b3ae309b33c660afa2"
+    },
+    "hash": "38c5b59b5ca01e7c7e48ccdff96e56d1809e408ea65df15c0f8e4f67a351b0a1",
+    "transacciones": [
+      {
+        "evento": {
+          "id": "CA-005",
+          "lote": "CAC-202",
+          "tipo": "DESPACHO",
+          "emisor": "transportista",
+          "cantidad": 90,
+          "fecha": "2026-10-13T10:00:00.000Z"
+        },
+        "firma": "RDrxwDFNNzFYVoqOTx2Lg0gVXTpN3iueJs2Hgctl+E9HH/KUoMoIEOcmTXLzWsFcFDCfDNA285q93lwUmN1LAQ=="
+      },
+      {
+        "evento": {
+          "id": "CA-006",
+          "lote": "CAC-202",
+          "tipo": "RECEPCION",
+          "emisor": "exportador",
+          "cantidad": 90,
+          "fecha": "2026-10-13T11:00:00.000Z"
+        },
+        "firma": "AMZomARrgQGGLpBOF88i1lKz7WEQvhgzNUjUkqWg6F2hLvgCRYyDXrJnFJCklSloDhFYUs43jNKpkKtr56I8Aw=="
+      }
+    ],
+    "votos": [
+      {
+        "validador": "v_productor",
+        "hashBloque": "38c5b59b5ca01e7c7e48ccdff96e56d1809e408ea65df15c0f8e4f67a351b0a1",
+        "firma": "Ie202d4Pa0yO9+0d77tKxvj7ydiEv0WPdmj60slfQyQyoR3/1pDUjXF69kIVRaOsw4/Z426rOeyis0yDwUnXCA=="
+      },
+      {
+        "validador": "v_cooperativa",
+        "hashBloque": "38c5b59b5ca01e7c7e48ccdff96e56d1809e408ea65df15c0f8e4f67a351b0a1",
+        "firma": "myv1c4NkuhGYnC+rHvXTAW5WjRwuC9urruX+zkG45i5ariPS6+Lx9vz3G7+S+KMoxh94wH2bSQZ+rC7ciV39BA=="
+      },
+      {
+        "validador": "v_transportista",
+        "hashBloque": "38c5b59b5ca01e7c7e48ccdff96e56d1809e408ea65df15c0f8e4f67a351b0a1",
+        "firma": "SzJSi09Wb6+BB9ZXe3HYWYzzKhGpIBrAzClV7aTM2jIsqGDHvJ8usZaqVLOW937ovZSZAd6mrrq4sCQbEjkSBw=="
+      },
+      {
+        "validador": "v_exportador",
+        "hashBloque": "38c5b59b5ca01e7c7e48ccdff96e56d1809e408ea65df15c0f8e4f67a351b0a1",
+        "firma": "wZxhKfydN5gKpwxuwRvFLp3m4yYzGdj0AO7ET2+TJC3zNSGmAqpOU4mOnL5fJYdUT9APNtPi0B5JfoRp+AoyAg=="
+      }
+    ]
+  }
+]

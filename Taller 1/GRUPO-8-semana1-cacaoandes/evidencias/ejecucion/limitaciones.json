@@ -1,0 +1,59 @@
+{
+  "nota": "Entorno efímero independiente",
+  "sondeos": [
+    {
+      "id": "L1",
+      "descripcion": "El exportador firma un REGISTRO (tarea del productor)",
+      "aceptado": true,
+      "consecuencia": "No hay autorización por rol y tipo de evento."
+    },
+    {
+      "id": "L2",
+      "descripcion": "El productor declara 15000 sacos en lugar de 150 y firma",
+      "aceptado": true,
+      "consecuencia": "La firma atribuye la declaración; no verifica el cacao físico."
+    },
+    {
+      "id": "L3",
+      "descripcion": "Recepción de 170 sacos tras un despacho de 150, certificada por quórum",
+      "aceptado": true,
+      "consecuencia": "No se concilian cantidades entre eventos."
+    },
+    {
+      "id": "L4",
+      "descripcion": "Recepción registrada antes que despacho y registro",
+      "aceptado": true,
+      "consecuencia": "No se controla la secuencia del lote ni las fechas."
+    },
+    {
+      "id": "L5",
+      "descripcion": "Una sola clave registrada a nombre de tres organizaciones (misma firma repetida)",
+      "aceptado": true,
+      "consecuencia": "La independencia depende de quién administra el registro."
+    },
+    {
+      "id": "L6",
+      "descripcion": "Historial falso con registro público y checkpoint sustituidos",
+      "aceptado": true,
+      "consecuencia": "Sin referencias confiables no hay garantía."
+    },
+    {
+      "id": "L6-control",
+      "descripcion": "El mismo historial falso contra el registro y checkpoint originales",
+      "aceptado": false,
+      "consecuencia": "Las referencias originales sí lo rechazan."
+    },
+    {
+      "id": "L7",
+      "descripcion": "Prueba que sitúa la tercera hoja en una cuarta posición inexistente (árbol impar)",
+      "aceptado": true,
+      "consecuencia": "La raíz no autentica el número de hojas; los bloques del caso (2 hojas) no presentan nivel impar."
+    },
+    {
+      "id": "L8",
+      "descripcion": "Transacción con firma inválida incluida respecto de una raíz que la contiene",
+      "aceptado": true,
+      "consecuencia": "Inclusión no implica autoría."
+    }
+  ]
+}

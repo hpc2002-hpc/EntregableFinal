@@ -1,0 +1,45 @@
+{
+  "red": "cacaoandes-aula-s1",
+  "organizaciones": [
+    "productor",
+    "cooperativa",
+    "transportista",
+    "exportador"
+  ],
+  "actores": {
+    "productor": {
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEApRgM90gEIOrAggcvtDPmLNT33dx9n1BahHf5UdB3Hvg=\n-----END PUBLIC KEY-----\n",
+      "huella": "8ae8ff9a0f9eba70c676828a7bb9a4eb6633d5f490d49bd3ab989a5805bc4ab1"
+    },
+    "cooperativa": {
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAmy7sevfDRAX/j3D2+/neQnbAkV2foDn/wcUUOUdNx7o=\n-----END PUBLIC KEY-----\n",
+      "huella": "c906de1c9dd08ec912adf3544e3d391fe0c8a331b8842d20d6f2f2b18fb79e9f"
+    },
+    "transportista": {
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAe/hlR8ZoTMDTIN4fcwUZYkQ00zcpAzuDNqy2jFJe7ng=\n-----END PUBLIC KEY-----\n",
+      "huella": "e77c7bf6261004813c3190feb94d570001ed9f5160a68e35933152fb8c2f4a2f"
+    },
+    "exportador": {
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAxBuXEuED8vYuTlgZsx4Sb924PpYKsPOsuoQULcy4TTE=\n-----END PUBLIC KEY-----\n",
+      "huella": "3795ce8a6394a396ad2ff3f22faeb33e63827819e659852a4f9bf6ba29d687fa"
+    }
+  },
+  "validadores": {
+    "v_productor": {
+      "organizacion": "productor",
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAwx2fywK/IShSFA0XIgg9NbcSv2vVaRhhuSvwEmyucTY=\n-----END PUBLIC KEY-----\n"
+    },
+    "v_cooperativa": {
+      "organizacion": "cooperativa",
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAFVFIEo8Zae6l9J26OYKm89uKS7lQHEp86o1gnbbzoHI=\n-----END PUBLIC KEY-----\n"
+    },
+    "v_transportista": {
+      "organizacion": "transportista",
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAYH6J/tWuAZ8BqPxyGqLts2uirmlKZwvgTDmRnJ3Bup0=\n-----END PUBLIC KEY-----\n"
+    },
+    "v_exportador": {
+      "organizacion": "exportador",
+      "publica": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAj2UMfL6oU/0xxpHM4iYvfWFYJVxpUw4vACKemw3Uldg=\n-----END PUBLIC KEY-----\n"
+    }
+  }
+}

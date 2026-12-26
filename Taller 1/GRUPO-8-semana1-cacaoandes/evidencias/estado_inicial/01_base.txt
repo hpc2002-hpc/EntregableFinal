@@ -1,0 +1,18 @@
+✔ B01 vector conocido SHA-256 (1.425559ms)
+✔ B02 el orden de campos no altera la representación canónica (0.257892ms)
+✔ B03 se rechazan valores no admitidos (0.194447ms)
+✔ B04 Merkle admite una sola hoja (0.420717ms)
+✔ B05 Merkle comprueba cada hoja de un árbol impar (0.525175ms)
+✔ B06 una prueba no acepta una posición fuera del árbol (0.191196ms)
+✔ B07 firmas separadas por dominio (3.329331ms)
+✔ B08 respaldo recupera la misma huella pública (95.011348ms)
+✔ B09 una contraseña incorrecta no recupera la clave (73.49897ms)
+✔ B10 el formato del respaldo limita los parámetros de derivación (36.305781ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 299.84672

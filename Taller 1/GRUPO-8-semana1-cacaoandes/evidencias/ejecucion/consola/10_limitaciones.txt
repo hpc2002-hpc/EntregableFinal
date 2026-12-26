@@ -1,0 +1,11 @@
+$ node scripts/sondeo_limitaciones.mjs
+L1 ACEPTADO  | El exportador firma un REGISTRO (tarea del productor) | No hay autorización por rol y tipo de evento.
+L2 ACEPTADO  | El productor declara 15000 sacos en lugar de 150 y firma | La firma atribuye la declaración; no verifica el cacao físico.
+L3 ACEPTADO  | Recepción de 170 sacos tras un despacho de 150, certificada por quórum | No se concilian cantidades entre eventos.
+L4 ACEPTADO  | Recepción registrada antes que despacho y registro | No se controla la secuencia del lote ni las fechas.
+L5 ACEPTADO  | Una sola clave registrada a nombre de tres organizaciones (misma firma repetida) | La independencia depende de quién administra el registro.
+L6 ACEPTADO  | Historial falso con registro público y checkpoint sustituidos | Sin referencias confiables no hay garantía.
+L6-control RECHAZADO | El mismo historial falso contra el registro y checkpoint originales | Las referencias originales sí lo rechazan.
+L7 ACEPTADO  | Prueba que sitúa la tercera hoja en una cuarta posición inexistente (árbol impar) | La raíz no autentica el número de hojas; los bloques del caso (2 hojas) no presentan nivel impar.
+L8 ACEPTADO  | Transacción con firma inválida incluida respecto de una raíz que la contiene | Inclusión no implica autoría.
+[código de salida: 0]

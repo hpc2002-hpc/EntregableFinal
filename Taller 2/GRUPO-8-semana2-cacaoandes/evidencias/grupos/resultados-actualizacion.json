@@ -1,0 +1,91 @@
+{
+  "caso": "CacaoAndes",
+  "total": 9,
+  "correctas": 9,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "U01 almacenamiento conserva el prefijo y añade límite global",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U02 actualización exige rol y pausa previa",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U03 actualización conserva dirección código del proxy estado y roles",
+      "grupo": "actualizacion",
+      "estado": "OK",
+      "evidencia": {
+        "antes": {
+          "proxy": "0x068F0eE9762F01d3bbD547b6a8EEb43B60420c6a",
+          "version": "V1",
+          "total": "1300",
+          "limiteOperacion": "800",
+          "limiteDiario": "1400",
+          "pausado": false,
+          "implementacionSlot": "0x000000000000000000000000445bac08f1effff9a3141db0898ef8f96f62376a",
+          "slots": [
+            "0x0000000000000000000000000000000000000000000000000000000000000514",
+            "0x0000000000000000000000000000000000000000000000000000000000000320",
+            "0x0000000000000000000000000000000000000000000000000000000000000578",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ]
+        },
+        "despues": {
+          "proxy": "0x068F0eE9762F01d3bbD547b6a8EEb43B60420c6a",
+          "version": "V2",
+          "total": "1300",
+          "limiteOperacion": "800",
+          "limiteDiario": "1400",
+          "pausado": true,
+          "implementacionSlot": "0x000000000000000000000000b3a99780752b6fbc5e366f3f01d92e9c4a44d626",
+          "slots": [
+            "0x0000000000000000000000000000000000000000000000000000000000000514",
+            "0x0000000000000000000000000000000000000000000000000000000000000320",
+            "0x0000000000000000000000000000000000000000000000000000000000000578",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x00000000000000000000000000000000000000000000000000000000000007d0"
+          ]
+        }
+      }
+    },
+    {
+      "caso": "U04 configuración global no puede quedar bajo el acumulado",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U05 V2 sin configurar rechaza operaciones",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U06 exceso global rechazado después del cambio de día",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U07 operación legítima de V2 aceptada",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U08 frontera global exacta y siguiente unidad",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    },
+    {
+      "caso": "U09 V2 conserva controles unitarios diarios y de pausa",
+      "grupo": "actualizacion",
+      "estado": "OK"
+    }
+  ],
+  "alcancePruebas": "Cada comprobación usa un snapshot que se revierte después; los recibos de la demostración final se guardan por separado."
+}

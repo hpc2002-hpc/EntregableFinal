@@ -1,0 +1,348 @@
+{
+  "checkpoint": {
+    "red": "cacaoandes-aula-s1",
+    "bloques": 3,
+    "ultimoHash": "84776f02feb50250556f6e1694910cb5db6d4da670a3c65733cea23a91418555"
+  },
+  "copias": [
+    {
+      "nodo": "productor",
+      "sha256": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+      "validaConCheckpoint": true
+    },
+    {
+      "nodo": "cooperativa",
+      "sha256": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+      "validaConCheckpoint": true
+    },
+    {
+      "nodo": "transportista",
+      "sha256": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+      "validaConCheckpoint": true
+    },
+    {
+      "nodo": "exportador",
+      "sha256": "8ddb1714762abb7ed6dbc7ba2f2df2f97a4099bc85431184a8078d0ca4e6a9b0",
+      "validaConCheckpoint": true
+    }
+  ],
+  "total": 25,
+  "correctas": 25,
+  "casos": [
+    {
+      "id": "S-F1",
+      "requisito": "Autoría",
+      "tipo": "positivo",
+      "descripcion": "Mensaje original con su firma",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "id": "S-F2",
+      "requisito": "Autoría",
+      "tipo": "negativo",
+      "descripcion": "Misma firma, cantidad 150 cambiada a 151",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "id": "S-M1",
+      "requisito": "Inclusión",
+      "tipo": "positivo",
+      "descripcion": "Primera transacción con la prueba recibida",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "id": "S-M2",
+      "requisito": "Inclusión",
+      "tipo": "negativo",
+      "descripcion": "Transacción modificada",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "id": "S-M3",
+      "requisito": "Inclusión",
+      "tipo": "negativo",
+      "descripcion": "Hermano de la prueba alterado",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "id": "S-M4",
+      "requisito": "Inclusión",
+      "tipo": "negativo",
+      "descripcion": "Raíz de referencia de otro bloque",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "id": "S-Q1",
+      "requisito": "Quórum",
+      "tipo": "positivo",
+      "descripcion": "Cuatro validadores disponibles",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": true,
+        "votosValidos": 4,
+        "organizaciones": 4,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-Q2",
+      "requisito": "Quórum",
+      "tipo": "positivo",
+      "descripcion": "Tres validadores disponibles",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": true,
+        "votosValidos": 3,
+        "organizaciones": 3,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-Q3",
+      "requisito": "Quórum",
+      "tipo": "negativo",
+      "descripcion": "Dos validadores disponibles",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": false,
+        "votosValidos": 2,
+        "organizaciones": 2,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-Q4",
+      "requisito": "Quórum",
+      "tipo": "negativo",
+      "descripcion": "Un voto repetido",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": false,
+        "votosValidos": 2,
+        "organizaciones": 2,
+        "errores": [
+          "Validador duplicado."
+        ]
+      }
+    },
+    {
+      "id": "S-Q5",
+      "requisito": "Quórum",
+      "tipo": "negativo",
+      "descripcion": "Tres votos correctos más uno repetido",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": false,
+        "votosValidos": 3,
+        "organizaciones": 3,
+        "errores": [
+          "Validador duplicado."
+        ]
+      }
+    },
+    {
+      "id": "S-Q6",
+      "requisito": "Quórum",
+      "tipo": "negativo",
+      "descripcion": "Tres claves atribuidas a una sola organización",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": false,
+        "votosValidos": 3,
+        "organizaciones": 1,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-Q7",
+      "requisito": "Quórum",
+      "tipo": "negativo",
+      "descripcion": "Voto válido emitido para otro bloque (bloque 1) junto a tres correctos",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": false,
+        "votosValidos": 3,
+        "organizaciones": 3,
+        "errores": [
+          "Voto con contenido o firma inválidos."
+        ]
+      }
+    },
+    {
+      "id": "S-Q8",
+      "requisito": "Quórum",
+      "tipo": "negativo",
+      "descripcion": "Validador desconocido junto a tres correctos",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "aceptado": false,
+        "votosValidos": 3,
+        "organizaciones": 3,
+        "errores": [
+          "Validador desconocido."
+        ]
+      }
+    },
+    {
+      "id": "S-C1",
+      "requisito": "Historial",
+      "tipo": "positivo",
+      "descripcion": "Historial completo con checkpoint",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "detalle": {
+        "ok": true,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-C2",
+      "requisito": "Historial",
+      "tipo": "negativo",
+      "descripcion": "Cantidad modificada sin recalcular hashes",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "ok": false,
+        "errores": [
+          "Hash o raíz inválidos en bloque 0.",
+          "Autoría inválida en bloque 0."
+        ]
+      }
+    },
+    {
+      "id": "S-C3",
+      "requisito": "Historial",
+      "tipo": "negativo",
+      "descripcion": "Cantidad modificada y hashes recalculados",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "ok": false,
+        "errores": [
+          "Autoría inválida en bloque 0.",
+          "Quórum inválido en bloque 0.",
+          "Quórum inválido en bloque 1.",
+          "Quórum inválido en bloque 2."
+        ]
+      }
+    },
+    {
+      "id": "S-C4",
+      "requisito": "Historial",
+      "tipo": "negativo",
+      "descripcion": "Sin el último bloque, contrastada con el checkpoint",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "detalle": {
+        "ok": false,
+        "errores": [
+          "La cadena difiere de la referencia confiable."
+        ]
+      }
+    },
+    {
+      "id": "S-C5",
+      "requisito": "Historial",
+      "tipo": "positivo",
+      "descripcion": "Sin el último bloque y SIN checkpoint (limitación)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "detalle": {
+        "ok": true,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-C6",
+      "requisito": "Historial",
+      "tipo": "positivo",
+      "descripcion": "Sin el último bloque con checkpoint SUSTITUIDO (limitación)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "detalle": {
+        "ok": true,
+        "errores": []
+      }
+    },
+    {
+      "id": "S-N-productor",
+      "requisito": "Réplica",
+      "tipo": "positivo",
+      "descripcion": "Copia de productor idéntica y válida",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "id": "S-N-cooperativa",
+      "requisito": "Réplica",
+      "tipo": "positivo",
+      "descripcion": "Copia de cooperativa idéntica y válida",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "id": "S-N-transportista",
+      "requisito": "Réplica",
+      "tipo": "positivo",
+      "descripcion": "Copia de transportista idéntica y válida",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "id": "S-N-exportador",
+      "requisito": "Réplica",
+      "tipo": "positivo",
+      "descripcion": "Copia de exportador idéntica y válida",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "id": "S-N-divergente",
+      "requisito": "Réplica",
+      "tipo": "negativo",
+      "descripcion": "Una copia divergente (truncada) contrastada con el checkpoint",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}
